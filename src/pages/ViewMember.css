@@ -1,0 +1,161 @@
+/* Card-style member grid */
+
+.members-page {
+    padding: 24px;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Helvetica Neue";
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.members-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.members-header h2 {
+    margin: 0;
+    color: #0b3359;
+    font-size: 20px;
+}
+
+.members-count {
+    background: rgba(75, 123, 255, 0.12);
+    color: #2b5dd6;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* Grid */
+.members-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+/* Card */
+.member-card {
+    background: linear-gradient(180deg, #ffffff, #fbfdff);
+    border: 1px solid rgba(12, 24, 40, 0.06);
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 8px 20px rgba(12, 24, 40, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.member-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 36px rgba(12, 24, 40, 0.10);
+}
+
+.card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.member-name {
+    font-weight: 700;
+    color: #0b3359;
+    font-size: 16px;
+}
+
+.bmi-badge {
+    background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 13px;
+    min-width: 56px;
+    text-align: center;
+}
+
+/* Body rows */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #244;
+    font-size: 13px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.label {
+    color: #6b7280;
+    font-weight: 600;
+}
+
+.value {
+    color: #0b3359;
+    font-weight: 600;
+    text-align: right;
+    max-width: 60%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Actions */
+.card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.btn {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.btn-edit {
+    background: #f1f5ff;
+    color: #1f4ed8;
+}
+
+.btn-delete {
+    background: #fff5f5;
+    color: #b91c1c;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(12, 24, 40, 0.06);
+}
+
+/* Empty state */
+.empty {
+    padding: 30px;
+    text-align: center;
+    color: #6b7280;
+    background: #f8fafc;
+    border-radius: 10px;
+    border: 1px dashed rgba(12, 24, 40, 0.04);
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+    .member-card {
+        padding: 12px;
+    }
+
+    .value {
+        max-width: 45%;
+    }
+}

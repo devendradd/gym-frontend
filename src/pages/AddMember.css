@@ -1,0 +1,124 @@
+/* Clean card-style form for AddMember */
+
+.add-member-page {
+  display: flex;
+  justify-content: center;
+  padding: 28px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.card {
+  width: 100%;
+  max-width: 880px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: 0 10px 30px rgba(9, 30, 66, 0.08);
+  border: 1px solid rgba(15, 48, 80, 0.06);
+}
+
+.card-title {
+  margin: 0 0 14px;
+  font-size: 20px;
+  color: #0b3954;
+}
+
+.alert {
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.alert-success { background: #e6fffa; color: #065f46; border: 1px solid #bdead7; }
+.alert-error { background: #ffeded; color: #742a2a; border: 1px solid #f3c2c2; }
+
+.member-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #123;
+}
+
+.form-row input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(12, 24, 40, 0.08);
+  background: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: box-shadow 120ms ease, border-color 120ms ease;
+}
+
+.form-row input:focus {
+  box-shadow: 0 4px 14px rgba(32, 56, 102, 0.06);
+  border-color: rgba(34, 102, 255, 0.32);
+}
+
+.error {
+  color: #b02020;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.bmi-row {
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+}
+
+.bmi-label input[readonly] {
+  background: linear-gradient(90deg,#f5f7ff,#fff);
+  color: #0b3359;
+  font-weight: 600;
+}
+
+.bmi-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #264653;
+  padding-left: 6px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: #f1f5f9;
+  color: #0b3359;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(12,24,40,0.06); }
+
+.btn.primary {
+  background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(64, 120, 255, 0.12);
+}
+
+@media (max-width: 720px) {
+  .form-row { grid-template-columns: 1fr; }
+  .bmi-info { flex-direction: row; gap: 8px; flex-wrap: wrap; }
+}
